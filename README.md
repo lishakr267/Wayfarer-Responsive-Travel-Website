@@ -59,11 +59,11 @@ Wayfarer-Travel-Website/
 
 ### Desktop View
 
-![WAYFARER Desktop View](screenshots/desktop-view.png)
+![WAYFARER Desktop View]
 
 ### Mobile View
 
-![WAYFARER Mobile View](screenshots/mobile-view.png)
+![WAYFARER Mobile View]
 
 ## How to Run
 
